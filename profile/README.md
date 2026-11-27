@@ -6,9 +6,7 @@ i have a website @ https://n-by.me yay its so cool go check it i guess
 <h5>knows</h5>
 <img src="https://skills.syvixor.com/api/icons?i=autohotkey,html,css&radius=64" >
 <h5>learning</h5>
-<img src="https://skills.syvixor.com/api/icons?i=nodejs,js,ts&radius=64" />
+<img src="https://skills.syvixor.com/api/icons?i=nodejs,js,ts,java,kotlin&radius=64" />
 <h5>libraries</h5>
 <img src="https://skills.syvixor.com/api/icons?i=react,tailwind,nextjs,discordjs,git&radius=64" />
-<h5>software</h5>
-<img src="https://skills.syvixor.com/api/icons?i=github,windows,vscode,discord,firefox&radius=64" />
 <sup>icons from https://github.com/syvixor/skills-icons</sup>
